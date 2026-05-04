@@ -1,0 +1,16 @@
+--- apps/web/src/App.tsx
++++ apps/web/src/App.tsx
+@@ -213,8 +213,10 @@
+         answer = "Bot config is missing from frontend.";
+       }
+       setMessages((prev) => [...prev, buildMessage("bot", answer, "Just now")]);
+-    } catch (error) {
+-      console.error(error);
+-      setMessages((prev) => [
+-        ...prev,
+-        buildMessage("bot", "Network error. Please try again.", "Just now")
+-      ]);
+     } finally {
+       setIsSending(false);
+     }
+   };

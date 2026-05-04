@@ -1,0 +1,39 @@
+--- apps/web/src/App.tsx
++++ apps/web/src/App.tsx
+@@ -226,30 +226,7 @@
+     } finally {
+       setIsSending(false);
+     }
+-  };
+-
+-  useEffect(() => {
+-    if (messagesEndRef.current) {
+-      messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
+-    }
+-  }, [messages, isPanelOpen]);
+-
+-  return (
+-    <WidgetLayout
+-      isPanelOpen={isPanelOpen}
+-      togglePanel={togglePanel}
+-      title={title}
+-      subtitle={subtitle}
+-      isSending={isSending}
+-    >
+-      <WidgetMessages
+-        messages={messages}
+-        isMenuOpen={isMenuOpen}
+-        setIsMenuOpen={setIsMenuOpen}
+-        onQuickReply={handleQuickReply}
+-        messagesEndRef={messagesEndRef}
+-      />
+-      <WidgetInput
+-        message={message}
+-        setMessage={setMessage}
+-        sendMessage={sendMessage}
+-        placeholder={placeholder}
+-      />
+-    </WidgetLayout>
+-  );
+-};
++  };

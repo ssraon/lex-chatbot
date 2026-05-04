@@ -1,0 +1,5 @@
+aws_region     = "us-east-1"
+bot_name       = "contribution-insights-bot"
+bot_alias_name = "prod"
+# Update only if your file path is different:
+# data_file_path = "${path.module}/../../contribution_transactions.json"

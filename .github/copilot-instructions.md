@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created. Created this file.
+- [x] Clarify Project Requirements. Monorepo with apps/api, apps/web, and shared using TypeScript.
+- [x] Scaffold the Project. Created workspace folders and base configs.
+- [x] Customize the Project. Added React widget frontend and Fastify + Lex backend with shared types.
+- [x] Install Required Extensions. No extensions required by project setup info.
+- [x] Compile the Project. Installed dependencies and verified typecheck/build.
+- [x] Create and Run Task. Added and ran "Run Full Stack Dev" task (npm run dev).
+- [x] Launch the Project. Debug mode launched.
+- [x] Ensure Documentation is Complete. README and this file are present and current.
